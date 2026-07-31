@@ -10,7 +10,7 @@ builder.Services.AddControllers().AddJsonOptions(options => { options.JsonSerial
 
 builder.Services.AddAutoMapper(typeof(EmployeeMappingProfile));
 
-//builder.Services.AddSingleton<IAuthorizationHandler, SameUserOrAdminHandler>();
+
 
 builder.Services.AddMediatR(cfg => cfg.RegisterServicesFromAssembly(typeof(CreateEmployeeCommandHandler).Assembly));
 
