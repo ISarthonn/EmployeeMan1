@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="EmployeeMan.Application/EmployeeMan.Application.csproj" />
+  <Project Path="EmployeeMan.Core/EmployeeMan.Core.csproj" />
+  <Project Path="EmployeeMan.Infrastructure/EmployeeMan.Infrastructure.csproj" />
+  <Project Path="EmployeeMan_API/EmployeeMan_API.csproj" />
+</Solution>
