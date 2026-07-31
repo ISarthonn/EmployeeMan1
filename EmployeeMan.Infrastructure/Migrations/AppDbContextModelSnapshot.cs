@@ -73,9 +73,7 @@ namespace EmployeeMan.Infrastructure.Migrations
 
                     b.Property<DateTime>("LastUpdated")
                         .IsConcurrencyToken()
-                        .ValueGeneratedOnAdd()
-                        .HasColumnType("timestamp with time zone")
-                        .HasDefaultValueSql("CURRENT_TIMESTAMP");
+                        .HasColumnType("timestamp with time zone");
 
                     b.Property<string>("Name")
                         .IsRequired()
